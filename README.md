@@ -16,7 +16,7 @@ The reference platform is composed of:
 
 ## UWB IoT Middleware details
 - Information about the UWB IoT Middleware architecture and components can be found in [UWBIoT_Middleware_Guide.pdf](UWBIoT_Middleware_Guide.pdf)
-- Description of the UWB IoT Middleware API can be found in [UWBIoT_API_Reference.pdf](UWBIoT_API_Reference.pdf)
+- Description of the UWB IoT Middleware API can be found in [UWBIoT_API_Reference_Guide.pdf](UWBIoT_API_Reference_Guide.pdf)
 
 
 ## Prerequisites
